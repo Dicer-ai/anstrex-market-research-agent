@@ -4,10 +4,12 @@ from datetime import datetime
 from typing import Dict, List, Optional
 import logging
 from dataclasses import dataclass
+import uuid
 
 from anstrex_client import AnstrexClient
 from keyword_generator import KeywordGenerator
 from image_downloader import ImageDownloader
+from pixeltable_integration import PixeltableResearchDatabase
 
 @dataclass
 class ResearchResult:
@@ -20,6 +22,8 @@ class ResearchResult:
     image_paths: Dict[str, str]
     total_ads_found: int
     timestamp: str
+    session_id: str = None
+    pixeltable_stored: bool = False
 
 class CompetitiveResearcher:
     """
@@ -29,7 +33,9 @@ class CompetitiveResearcher:
     def __init__(self, 
                  anstrex_api_key: str,
                  openai_api_key: str,
-                 output_base_dir: str = "./outputs"):
+                 output_base_dir: str = "./outputs",
+                 use_pixeltable: bool = True,
+                 pixeltable_db_name: str = "anstrex_research"):
         
         # Get base URL from environment variable, fallback to default
         anstrex_base_url = os.getenv('ANSTREX_BASE_URL', 'https://restapi.anstrex.com')
@@ -37,6 +43,20 @@ class CompetitiveResearcher:
         self.anstrex_client = AnstrexClient(anstrex_api_key, anstrex_base_url)
         self.keyword_generator = KeywordGenerator(openai_api_key)
         self.output_base_dir = output_base_dir
+        self.use_pixeltable = use_pixeltable
+        
+        # Initialize Pixeltable database
+        self.pixeltable_db = None
+        if self.use_pixeltable:
+            try:
+                self.pixeltable_db = PixeltableResearchDatabase(
+                    db_name=pixeltable_db_name,
+                    openai_api_key=openai_api_key
+                )
+                logging.info("Pixeltable database initialized successfully")
+            except Exception as e:
+                logging.error(f"Failed to initialize Pixeltable database: {e}")
+                self.use_pixeltable = False
         
         logging.basicConfig(level=logging.INFO)
         self.logger = logging.getLogger(__name__)
@@ -97,7 +117,8 @@ class CompetitiveResearcher:
         self.logger.info("Downloading creative images...")
         image_paths = image_downloader.download_creative_images(all_ads)
         
-        # Step 7: Prepare final results
+        # Step 7: Generate session ID and prepare final results
+        session_id = str(uuid.uuid4())
         result = ResearchResult(
             offer_id=offer_id,
             offer_data=offer_data,
@@ -106,10 +127,48 @@ class CompetitiveResearcher:
             ad_gravity_results=gravity_results,
             image_paths=image_paths,
             total_ads_found=len(all_ads),
-            timestamp=datetime.now().isoformat()
+            timestamp=datetime.now().isoformat(),
+            session_id=session_id
         )
         
-        # Step 8: Save results to JSON
+        # Step 8: Store in Pixeltable database (if enabled)
+        if self.use_pixeltable and self.pixeltable_db:
+            try:
+                self.logger.info("Storing data in Pixeltable database...")
+                
+                # Store offer data
+                stored_offer_id = self.pixeltable_db.store_offer(offer_data)
+                
+                # Store research session
+                session_data = {
+                    'session_id': session_id,
+                    'offer_id': stored_offer_id,
+                    'timestamp': result.timestamp,
+                    'keywords': keywords,
+                    'total_ads_found': len(all_ads),
+                    'total_images_downloaded': len(image_paths),
+                    'search_parameters': {
+                        'max_keywords': max_keywords,
+                        'max_ads_per_sort': max_ads_per_sort,
+                        'geo': geo
+                    },
+                    'status': 'completed'
+                }
+                self.pixeltable_db.store_research_session(session_data)
+                
+                # Store ads data
+                stored_ads_count = self.pixeltable_db.store_ads(
+                    all_ads, session_id, stored_offer_id, image_paths
+                )
+                
+                result.pixeltable_stored = True
+                self.logger.info(f"Successfully stored {stored_ads_count} ads in Pixeltable database")
+                
+            except Exception as e:
+                self.logger.error(f"Error storing data in Pixeltable database: {e}")
+                result.pixeltable_stored = False
+        
+        # Step 9: Save results to JSON (backward compatibility)
         self._save_results_to_json(result, output_dir)
         
         self.logger.info(f"Research completed. Found {len(all_ads)} unique ads, downloaded {len(image_paths)} images")
@@ -187,10 +246,12 @@ class CompetitiveResearcher:
         output_data = {
             "research_metadata": {
                 "offer_id": result.offer_id,
+                "session_id": result.session_id,
                 "timestamp": result.timestamp,
                 "total_ads_found": result.total_ads_found,
                 "total_images_downloaded": len(result.image_paths),
-                "keywords_used": result.keywords
+                "keywords_used": result.keywords,
+                "pixeltable_stored": result.pixeltable_stored
             },
             "offer_data": result.offer_data,
             "ad_strength_results": self._clean_ad_data(result.ad_strength_results),
@@ -306,3 +367,75 @@ class CompetitiveResearcher:
         
         sorted_geos = sorted(geo_counts.items(), key=lambda x: x[1], reverse=True)
         return [{"country": geo, "count": count} for geo, count in sorted_geos]
+    
+    # Pixeltable query methods
+    def get_database_stats(self) -> Dict:
+        """Get Pixeltable database statistics."""
+        if not self.use_pixeltable or not self.pixeltable_db:
+            return {"error": "Pixeltable not enabled or not initialized"}
+        
+        try:
+            return self.pixeltable_db.get_database_stats()
+        except Exception as e:
+            self.logger.error(f"Error getting database stats: {e}")
+            return {"error": str(e)}
+    
+    def search_ads_by_description(self, query: str, limit: int = 20) -> List[Dict]:
+        """Search ads using semantic similarity on image descriptions."""
+        if not self.use_pixeltable or not self.pixeltable_db:
+            self.logger.warning("Pixeltable not enabled - cannot perform semantic search")
+            return []
+        
+        try:
+            return self.pixeltable_db.search_ads_by_description(query, limit)
+        except Exception as e:
+            self.logger.error(f"Error in semantic search: {e}")
+            return []
+    
+    def get_top_performing_ads(self, metric: str = 'ad_strength', limit: int = 20) -> List[Dict]:
+        """Get top performing ads from Pixeltable database."""
+        if not self.use_pixeltable or not self.pixeltable_db:
+            self.logger.warning("Pixeltable not enabled - cannot query database")
+            return []
+        
+        try:
+            return self.pixeltable_db.get_top_performing_ads(metric, limit)
+        except Exception as e:
+            self.logger.error(f"Error getting top performing ads: {e}")
+            return []
+    
+    def get_ads_with_people(self, limit: int = 50) -> List[Dict]:
+        """Get ads that contain people in the images."""
+        if not self.use_pixeltable or not self.pixeltable_db:
+            self.logger.warning("Pixeltable not enabled - cannot query database")
+            return []
+        
+        try:
+            return self.pixeltable_db.get_ads_with_people(limit)
+        except Exception as e:
+            self.logger.error(f"Error getting ads with people: {e}")
+            return []
+    
+    def get_recent_research_sessions(self, limit: int = 10) -> List[Dict]:
+        """Get recent research sessions from Pixeltable database."""
+        if not self.use_pixeltable or not self.pixeltable_db:
+            self.logger.warning("Pixeltable not enabled - cannot query database")
+            return []
+        
+        try:
+            return self.pixeltable_db.get_research_sessions(limit)
+        except Exception as e:
+            self.logger.error(f"Error getting research sessions: {e}")
+            return []
+    
+    def get_ads_for_offer(self, offer_id: str, limit: int = 100) -> List[Dict]:
+        """Get all ads for a specific offer from Pixeltable database."""
+        if not self.use_pixeltable or not self.pixeltable_db:
+            self.logger.warning("Pixeltable not enabled - cannot query database")
+            return []
+        
+        try:
+            return self.pixeltable_db.get_ads_for_offer(offer_id, limit)
+        except Exception as e:
+            self.logger.error(f"Error getting ads for offer: {e}")
+            return []
