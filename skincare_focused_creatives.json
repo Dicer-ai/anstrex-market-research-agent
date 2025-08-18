@@ -1,0 +1,86 @@
+{
+  "batch_name": "vibriance_competitor_analysis_briefs_20250812",
+  "models": ["gpt-image-1"],
+  "prompts": [
+    {
+      "id": "vib_compete_01",
+      "generation_type": "new",
+      "prompt_text": "Extreme macro photograph of severely wrinkled lips and mouth area, showing deep vertical lines above the upper lip under harsh natural window light. The image captures every crevice and texture with medical photography precision. Shot with a slightly shaky hand creating subtle blur at the edges, giving it an amateur selfie quality. The background shows blurred bathroom tiles. No makeup or lip color, just raw skin texture that creates immediate visual impact. Documentary-style realism with slight grain from phone camera compression.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_02",
+      "generation_type": "new",
+      "prompt_text": "Five women of different ethnicities aged 50-70 holding up small amber serum bottles at chest level in a Costco warehouse setting. They're wearing casual everyday clothes, standing naturally with genuine smiles. Industrial warehouse shelving visible in background with bulk products. Harsh fluorescent lighting from above creates authentic shadows. Each woman holds the bottle differently - some showing label, others just gripping naturally. Shot from slightly below eye level. Include product reference for accuracy.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_03",
+      "generation_type": "new",
+      "prompt_text": "Split screen showing the same woman's neck area - left side with dramatic crepey skin texture and visible horizontal lines, right side smooth and tightened. Harsh side lighting emphasizes the texture difference. Background is plain beige (#E7CBA8) bathroom wall. No face visible, just neck from chin to collarbone. Amateur quality with slight overexposure on the smooth side. Phone camera quality with visible compression artifacts.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_04",
+      "generation_type": "new",
+      "prompt_text": "Close-up of a hand at exactly 61.8% frame height (golden ratio position) showing extreme age spots and wrinkled texture on the back of the hand. The hand is positioned palm-down against white bedsheets with morning sunlight creating dramatic shadows in the wrinkles. Visible liver spots of various sizes and colors. Wedding ring visible to add authenticity. Shot from directly above with slight camera tilt. Deliberately include a typo watermark reading 'Vbrance' in corner.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_05",
+      "generation_type": "new",
+      "prompt_text": "Bathroom counter cluttered with 40+ different skincare products, tubes, jars, and bottles creating overwhelming chaos. In the center, one small amber bottle stands out with a bright sticky note saying 'THIS ONE!' attached. Harsh bathroom lighting from above. Various brand bottles visible but blurred. Toothbrush, hair ties, and everyday mess visible. Shot at slight angle showing depth. Morning light from window creating lens flare.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_06",
+      "generation_type": "new",
+      "prompt_text": "Extreme close-up of crow's feet wrinkles around an eye, showing deep lines radiating outward. The skin texture is captured in brutal detail with every pore visible. Natural daylight from a car window illuminates the wrinkles creating deep shadows. Partial view of reading glasses frame visible. Background shows blurred car interior. Documentary style with slight motion blur as if taken quickly. No makeup, showing raw skin reality.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_07",
+      "generation_type": "new",
+      "prompt_text": "Woman's face reflected in a cracked compact mirror showing distorted view with emphasis on forehead wrinkles and age spots. The mirror has spider web cracks radiating from center. Harsh fluorescent store lighting from above. Background shows blurred pharmacy or CVS interior. The reflection is fragmented showing different angles of aging. Hand holding mirror visible with age spots. Amateur snapshot quality.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_08",
+      "generation_type": "new",
+      "prompt_text": "Side profile silhouette of woman's face against bright window showing dramatic sagging jowl and neck area. The backlighting creates a stark outline emphasizing loose skin and turkey neck. Interior room is dark creating high contrast. Curtains frame the window. Profile shows from forehead to chest. Documentary style with grainy quality from high ISO. Brutal honesty in showing aging profile.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_09",
+      "generation_type": "new",
+      "prompt_text": "Zoom call screenshot showing woman's face with harsh ring light revealing every wrinkle, age spot and imperfection. The computer screen shows her horrified expression as she sees herself. Laptop keyboard visible at bottom. Room lighting mixed with screen glow. Other Zoom participants visible as tiny boxes. Red 'recording' dot visible. Include digital artifacts and slight pixelation. Time stamp shows 7:31 AM.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_compete_10",
+      "generation_type": "new",
+      "prompt_text": "Before/after style but showing two different women side by side - left shows woman with deep marionette lines and sagging cheeks, right shows different woman with tight, smooth skin. Both wearing same beige (#E7CBA8) shirt to create confusion. Same bathroom background. Same lighting. But deliberately different people to create cognitive dissonance. Include small text saying '2 different women, same age (67)' at bottom.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    }
+  ]
+}

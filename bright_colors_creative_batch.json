@@ -1,0 +1,62 @@
+{
+  "batch_name": "bright_vibrant_native_batch_16x9",
+  "models": ["gpt-image-1"],
+  "prompts": [
+    {
+      "id": "bright_001_energetic_orange",
+      "generation_type": "new",
+      "prompt_text": "Extreme close-up of a woman's hand holding a small vibrant orange skincare tube against a bright turquoise tiled bathroom wall, natural morning sunlight creating harsh shadows, slightly overexposed, amateur phone photo quality, the tube has a simple white label with barely visible text, water droplets on the tiles catching light creating prismatic effects, slight motion blur on the hand suggesting urgency, 16:9 aspect ratio, shot from slightly below at an unusual angle",
+      "ad_reference": null,
+      "product_reference": "vibrant_orange_tube"
+    },
+    {
+      "id": "bright_002_yellow_discovery",
+      "generation_type": "new",
+      "prompt_text": "CVS pharmacy shelf with one bright yellow box standing out among dozens of beige and white products, harsh fluorescent lighting creating unflattering shadows, slightly tilted camera angle like someone quickly snapping a photo while shopping, price tags visible but blurry, other shoppers' hands reaching into frame from the edges, slight grain and imperfect focus, 16:9 aspect ratio, the yellow box appears to be glowing under the store lights",
+      "ad_reference": null,
+      "product_reference": "yellow_standout_box"
+    },
+    {
+      "id": "bright_003_pink_mirror",
+      "generation_type": "new",
+      "prompt_text": "Bathroom mirror selfie gone wrong showing a woman's shocked expression as she notices deep laugh lines, bright hot pink LED ring light creating surreal neon glow on her face, messy bathroom counter with colorful products scattered everywhere, toothpaste splatter on mirror, slight digital artifacts from front-facing camera, unflattering upward angle, 16:9 aspect ratio, the pink light makes the wrinkles appear more dramatic",
+      "ad_reference": null,
+      "product_reference": null
+    },
+    {
+      "id": "bright_004_green_natural",
+      "generation_type": "new",
+      "prompt_text": "Macro shot of bright emerald green cream being squeezed onto a finger tip, natural outdoor lighting with dappled sunlight through leaves visible in background blur, slight overexposure making the green appear to glow, tiny air bubbles in the cream texture visible, finger has natural imperfections and cuticles showing, garden setting suggested by out of focus greenery, 16:9 aspect ratio, shot handheld with slight camera shake",
+      "ad_reference": null,
+      "product_reference": "emerald_green_cream"
+    },
+    {
+      "id": "bright_005_electric_blue",
+      "generation_type": "new",
+      "prompt_text": "Five women of different ages holding electric blue bottles while standing in a warehouse store like Costco, harsh overhead warehouse lighting, concrete floors and metal shelving visible, they're arranged naturally not posed, wearing everyday clothes in various bright colors (coral, lime, purple), slight motion blur on one person suggesting candid moment, shopping carts in background, 16:9 aspect ratio, industrial setting with pops of vibrant color",
+      "ad_reference": null,
+      "product_reference": "blue_bottle_warehouse"
+    },
+    {
+      "id": "bright_006_purple_shock",
+      "generation_type": "new",
+      "prompt_text": "Extreme close-up of crow's feet around an eye illuminated by bright purple screen glow from a laptop, showing every line and texture in harsh detail, slight screen reflection visible in the eye, dark room setting makes the purple light more dramatic, slightly out of focus laptop keyboard in foreground, timestamp showing 2:47 AM visible on screen, 16:9 aspect ratio, unflattering angle emphasizing skin texture",
+      "ad_reference": null,
+      "product_reference": null
+    },
+    {
+      "id": "bright_007_rainbow_chaos",
+      "generation_type": "new",
+      "prompt_text": "Overhead shot of a messy vanity table covered in 40+ skincare products in every bright color imaginable creating a rainbow chaos effect, harsh ring light creating strong shadows, products knocked over and leaking, price tags and receipts scattered around, one hand reaching desperately toward a simple white bottle in the center, slight tilt-shift effect making edges blurry, 16:9 aspect ratio, overwhelming decision fatigue visualization",
+      "ad_reference": null,
+      "product_reference": "white_bottle_solution"
+    },
+    {
+      "id": "bright_008_neon_transformation",
+      "generation_type": "new",
+      "prompt_text": "Split screen showing the same hand under different colored LED lights - harsh magenta on left showing age spots clearly, soft golden yellow on right where spots seem to disappear, black background making colors pop dramatically, slight pixelation between the split suggesting digital manipulation, water droplets on skin catching the colored light, 16:9 aspect ratio, amateur ring light setup visible at edges of frame",
+      "ad_reference": null,
+      "product_reference": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "batch_name": "vibriance_variety_batch_20250812",
+  "models": ["gpt-image-1"],
+  "prompts": [
+    {
+      "id": "vib_clinical_authority_01",
+      "generation_type": "new",
+      "prompt_text": "Amateur phone photo taken in dermatologist waiting room, slightly tilted angle. On the beige (#E7CBA8) examination table paper, someone has left behind a clinical intake form with handwritten notes visible: '61 yo, crow's feet improvement noted, patient using Vbrance [deliberate typo] cream'. Next to it, a worn medical journal open to a page about retinol studies with coffee ring stain on corner. Harsh fluorescent lighting creates subtle shadows. In soft focus background: medical degree on wall (text illegible), jar of tongue depressors. Shot from standing position looking down at 61.8% frame height. Natural grain, slight motion blur on edges like photographer was being discrete. No faces visible.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "9:16"
+    },
+    {
+      "id": "vib_bathroom_archaeology_02",
+      "generation_type": "new",
+      "prompt_text": "Candid photo of someone cleaning out bathroom cabinet, shot from doorway perspective. Multiple generations of skincare products scattered on counter - dusty bottles from 2019, half-used jars with peeling labels, expired serums. In the center, clearing has been made with exactly 5 similar-looking beige containers arranged in a subtle pentagram pattern (not obvious, just naturally placed). Harsh bathroom lighting, slight steam on mirror edge. A sticky note reads 'Mom's routine - finally working!' with arrow pointing to the beige products. Old products have dust rings, new ones have fingerprints and daily-use wear. Natural clutter, real bathroom mess aesthetic.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "4:5"
+    },
+    {
+      "id": "vib_costco_comparison_03",
+      "generation_type": "new",
+      "prompt_text": "Sneaky phone photo in Costco beauty aisle, slightly blurry from quick capture. Shopping cart in foreground contains bulk paper towels and a small beige skincare jar sitting on child seat. In background, elderly woman examining $89.99 anti-aging set while another woman walks past with cart full of the beige jars (at least 7 visible). Price comparison list handwritten on receipt paper visible in cart: 'Dept store - $165, Online - $79, Here - $42'. Warehouse fluorescent lighting, concrete floor visible, slight motion blur on passing shoppers. Industrial shelving creates natural framing. Shot at hip height, casual angle.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_texture_revelation_04",
+      "generation_type": "new",
+      "prompt_text": "Extreme macro shot of cream being spread on textured surface that could be skin or paper - deliberately ambiguous. The cream forms unexpected patterns resembling topographical maps or tree rings. Thickness variations show through natural lighting from window (not studio). Some areas show the beige base color #E7CBA8, others catch light to appear pearl-white. A few tiny bubbles trapped in the cream add imperfection. Single piece of dust or lint visible. In soft focus at edge: partial view of applicator or finger with slight tremor blur. Shot with phone macro mode, slight vignetting at corners. Grainy texture from digital zoom.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "1:1"
+    },
+    {
+      "id": "vib_morning_disruption_05",
+      "generation_type": "new",
+      "prompt_text": "5:47 AM on bedside alarm clock (red LED digits). Messy nightstand with reading glasses, half-drunk water, and phone charging cable tangled around beige skincare jar. Morning light barely coming through blinds creates striped shadows across scene. A note card propped against lamp has daily face mapping - circles drawn on face diagram with dates: 'Day 1, Day 7, Day 14...' getting progressively smaller. Coffee mug ring stain on wood surface. Slight camera shake like someone just woke up and grabbed phone. Pills scattered near water glass, tissues crumpled nearby - real morning chaos.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "4:5"
+    },
+    {
+      "id": "vib_unboxing_moment_06",
+      "generation_type": "new",
+      "prompt_text": "Kitchen counter unboxing scene, harsh overhead light. Shipping box torn open revealing 5 beige jars nestled in biodegradable packing peanuts (some spilled on counter). One jar lifted out mid-frame showing slight motion blur. Shipping invoice visible with 'Subscribe & Save -40%' highlighted in yellow. In background: coffee maker, fruit bowl, everyday kitchen mess. Someone's written '!!!' on the box in sharpie. A pair of reading glasses and scissors on counter. Packing peanuts stuck to someone's sleeve edge (barely visible). Natural shadows, no staging, authentic unpacking moment captured.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_generational_mirror_07",
+      "generation_type": "new",
+      "prompt_text": "Bathroom mirror selfie attempt gone wrong - phone visible in reflection but faces cut off at foreheads. Two hands visible applying cream, one with age spots and wedding ring (70s), one with gel manicure (40s). Mirror has toothpaste splatter spots. Sticky notes on mirror with skincare schedule, one says 'Mom's secret!' with arrow. Beige jar on counter between them. Harsh bathroom lighting creates unflattering shadows (authentic, not beautified). Hair clips and everyday bathroom items visible. Natural fluorescent light color cast. Slight mirror fog at edges from shower steam.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "9:16"
+    },
+    {
+      "id": "vib_calendar_progression_08",
+      "generation_type": "new",
+      "prompt_text": "Wall calendar in kitchen, shot at angle from someone sitting at table. Calendar shows month view with small face doodles drawn in corners of dates - sad faces gradually becoming neutral then slight smiles over 23 days. Day 24 circled in red pen with '!!!' written. Coffee stain ring on calendar corner. Beige jar sitting on counter below calendar with morning pills and vitamins scattered around. Natural morning light from window creates realistic shadows. Calendar is generic pharmacy freebie type, slightly curled at edges. Magnets and coupons visible on fridge edge in background.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "4:5"
+    },
+    {
+      "id": "vib_texture_comparison_09",
+      "generation_type": "new",
+      "prompt_text": "Split composition on bathroom counter - left side shows thick, goopy white cream that won't absorb (forming peaks and valleys), right side shows beige cream spread thin and nearly invisible. Natural bathroom lighting from above. A finger swipe through each shows the difference - white cream pills and balls up, beige smooths perfectly. Water droplets on counter add authenticity. Edge of sink visible, toothbrush holder in soft focus. Someone started writing 'FINALLY' in the white cream with fingertip but only got to 'FIN'. No product packages visible, just the cream textures telling the story.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_routine_graveyard_10",
+      "generation_type": "new",
+      "prompt_text": "Overhead shot of bathroom drawer pulled open revealing skincare product graveyard. At least 15 abandoned products pushed to back - expensive brands with barely-used contents, dusty pumps, separated serums. In front section, organized row of exactly 5 beige containers with worn labels from daily handling. Someone's drawn a crude map on drawer bottom in ballpoint pen showing 'AM' and 'PM' zones with arrows. A receipt tucked in corner shows '$312 wasted' circled in red. Natural overhead bathroom light, authentic drawer mess with hair ties, bobby pins mixed in. Slight shadow from photographer leaning over.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "1:1"
+    }
+  ]
+}

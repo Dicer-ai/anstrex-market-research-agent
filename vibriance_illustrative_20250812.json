@@ -1,0 +1,86 @@
+{
+  "batch_name": "vibriance_illustrative_20250812",
+  "models": ["gpt-image-1"],
+  "prompts": [
+    {
+      "id": "vib_illust_eye_diagram_01",
+      "generation_type": "new",
+      "prompt_text": "Educational beauty illustration showing a close-up of human eyes in flat design style, with bright pink and coral circles highlighting dark under-eye bags and crow's feet, annotated with small arrows pointing to problem areas, soft pastel background with mint green and peach tones, magazine infographic aesthetic, clean vector art style, no text",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_skin_layers_02",
+      "generation_type": "new",
+      "prompt_text": "Medical illustration style cross-section of facial skin showing three distinct layers in vibrant colors - epidermis in light pink, dermis in coral, hypodermis in yellow, with dark spots and aging markers highlighted in purple circles, educational anatomy poster style, bright and colorful like a dermatology textbook diagram, clean scientific illustration",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_face_zones_03",
+      "generation_type": "new",
+      "prompt_text": "Beauty tutorial illustration of a woman's face divided into color-coded zones showing common aging areas, forehead lines marked in orange, nasolabial folds in pink, under-eyes in purple, neck lines in blue, flat illustration style like a skincare app interface, bright and engaging colors, minimalist geometric design",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_before_after_04",
+      "generation_type": "new",
+      "prompt_text": "Split-screen illustration showing the same woman's face in simple line art style, left side with detailed wrinkles and age spots drawn in red and brown, right side smooth and clear, hand-drawn beauty illustration style, watercolor wash background in turquoise and coral, editorial beauty magazine aesthetic",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_magnified_pores_05",
+      "generation_type": "new",
+      "prompt_text": "Illustrated magnifying glass over a section of skin showing enlarged pores and texture issues in cross-section view, bright yellow magnifying glass rim, skin illustrated in peachy tones with dark blue dots representing clogged pores, playful scientific illustration style, colorful and educational like a beauty blog infographic",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_aging_timeline_06",
+      "generation_type": "new",
+      "prompt_text": "Horizontal timeline illustration showing four stages of skin aging through simple face profiles, ages 30-40-50-60, progressive addition of illustrated lines and spots in bright colors, rainbow gradient background from pink to purple to blue, minimalist infographic style, beauty education poster aesthetic",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_spot_mapping_07",
+      "generation_type": "new",
+      "prompt_text": "Illustration of a woman's face with various types of dark spots and hyperpigmentation marked with colorful circles and arrows - sun spots in orange, age spots in brown, melasma patches in purple, clean vector illustration style, bright mint green background, dermatology chart aesthetic, educational and clinical",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_neck_lines_08",
+      "generation_type": "new",
+      "prompt_text": "Anatomical beauty illustration focusing on neck and décolletage area, horizontal lines and creases highlighted with neon pink arrows and circles, skin rendered in soft peach tones, technical drawing style mixed with beauty illustration, bright coral and teal accents, magazine tutorial aesthetic",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_cellular_view_09",
+      "generation_type": "new",
+      "prompt_text": "Microscopic illustration showing skin cells in vibrant colors - healthy cells in bright green, damaged cells in red and orange, collagen fibers as blue spirals, scientific yet approachable illustration style, looks like an animated biology textbook page, educational and colorful, no text or labels",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_illust_hand_comparison_10",
+      "generation_type": "new",
+      "prompt_text": "Illustration of two hands side by side in flat design style, left hand showing age spots as brown circles, prominent veins in blue lines, and wrinkled texture with crosshatch shading, right hand smooth and even-toned, bright yellow and pink geometric background, beauty tutorial illustration style, clean and educational",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    }
+  ]
+}

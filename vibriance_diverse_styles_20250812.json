@@ -1,0 +1,86 @@
+{
+  "batch_name": "vibriance_diverse_styles_20250812",
+  "models": ["gpt-image-1"],
+  "prompts": [
+    {
+      "id": "vib_lifestyle_coffee_01",
+      "generation_type": "new",
+      "prompt_text": "Amateur photo taken with phone, slightly tilted angle, morning coffee shop table scene, weathered wooden surface with natural grain patterns, ceramic coffee mug with lipstick stain on rim positioned at golden ratio (61.8% frame height), crumpled receipt showing $47.82 total, reading glasses folded nearby with fingerprint smudges. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, placed casually next to coffee like someone just applied it. Natural window light creating soft shadows, shallow depth of field with background slightly blurred showing other cafe patrons, small beige (#E7CBA8) napkin under mug, condensation ring on table, authentic cafe ambient lighting.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_winter_car_02",
+      "generation_type": "new",
+      "prompt_text": "Phone photo from driver's perspective, frost patterns on windshield edges creating natural vignette, car heater vents visible and pointed upward, dry winter morning light filtering through icy glass, dashboard showing temperature reading of 28°F, wool glove placed on passenger seat, small travel-sized skincare items in cup holder. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned naturally in cup holder with slight condensation on product from temperature change, steering wheel partially visible, authentic car interior textures, no professional lighting.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_laptop_blue_03",
+      "generation_type": "new",
+      "prompt_text": "Nighttime desk scene shot with phone camera, laptop screen casting blue glow on surrounding area showing '11:47 PM' in corner, multiple browser tabs visible but blurred (one clearly shows 'skin care routine for...'), sticky notes with handwritten reminders on monitor edge including 'Drink water!' and 'Night routine', desk lamp creating warm/cool light contrast. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned next to laptop catching both blue and warm light. Coffee mug with cold coffee, phone charging cable tangled nearby, beige (#E7CBA8) microfiber cloth, authentic home office clutter.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_airport_security_04",
+      "generation_type": "new",
+      "prompt_text": "Overhead phone photo of gray TSA security bin, airport checkpoint aesthetic, travel-sized toiletries in clear quart bag following 3-1-1 rule, exactly 5 small containers visible through plastic. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, visible through clear bag as the prominent item among other travel toiletries. Boarding pass corner showing 'Gate B27', watch and wedding ring placed separately in bin, harsh fluorescent airport lighting creating flat shadows, authentic security checkpoint environment, slight motion blur suggesting movement.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_smoothie_wellness_05",
+      "generation_type": "new",
+      "prompt_text": "Morning kitchen counter scene, amateur food photography style, half-finished smoothie bowl with berries and seeds, wooden spoon with purple residue resting on bowl edge, scattered chia seeds on marble counter, morning supplements and vitamins in weekly organizer nearby with 'W' compartment open. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned among the wellness items as part of morning routine. Natural light from kitchen window, beige (#E7CBA8) linen napkin casually placed, water glass with lemon slice, authentic breakfast preparation mess.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_diy_mixing_06",
+      "generation_type": "new",
+      "prompt_text": "Kitchen counter DIY disaster scene shot with phone, glass mixing bowl with failed homemade face mask attempt (oatmeal, honey, yogurt texture visible and separating), wooden spoon with mixture dripping, measuring spoons scattered, honey jar with sticky lid, opened box of baking soda tipped over spilling powder. Recipe printout with stains saying 'Grandma's secret recipe' crossed out in frustration. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned as the 'professional alternative' standing clean and simple next to the mess. Natural kitchen lighting, amateur documentation style.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_drugstore_shelf_07",
+      "generation_type": "new",
+      "prompt_text": "Phone photo in CVS/Walgreens aisle, slightly blurry from quick discrete capture, overwhelming shelf of skincare products at eye level, price tags visible showing range from $7.99 to $89.99, one tag showing 'Buy 2 Get 1 Free' promotion. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned prominently with hand reaching toward it. Harsh fluorescent store lighting creating glare on packaging, shopping basket handle visible in corner with reading glasses and coupons, beige (#E7CBA8) colored products standing out among colorful packaging chaos.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_calendar_time_08",
+      "generation_type": "new",
+      "prompt_text": "Desk calendar pages being flipped showing motion blur, three months visible with different stages of marking - first month has question marks, second month has checkmarks increasing, third month has smiley faces drawn. Dates circled in different colored pens showing routine evolution, sticky note saying '60 days - it worked!' with exclamation points. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, placed next to calendar as daily reminder with slight wear from handling. Pen laying across current month, coffee ring stain on previous month, natural desk lamp lighting.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_global_beauty_09",
+      "generation_type": "new",
+      "prompt_text": "Overhead shot of wooden table, various international beauty items scattered in authentic flat lay, Korean sheet mask package with Hangul text torn open, French pharmacy tube with Eiffel tower logo squeezed from bottom, jade roller with fingerprints, turmeric powder in small brass bowl with spoon, rose water bottle with Arabic script. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned centrally as the 'universal solution'. Beige (#E7CBA8) silk scarf draped casually, passport corner visible with stamps, natural window light creating varied shadows, items overlapping naturally.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_texture_temperature_10",
+      "generation_type": "new",
+      "prompt_text": "Extreme close-up macro shot with phone camera, split composition showing hot towel steam on left side with visible fiber texture and condensation droplets forming rivulets, cold marble surface on right with water beads and slight frost formation, dramatic temperature contrast visible. Using attached product reference, represent the Vibriance product with perfect visual accuracy including shape, color, labeling, and proportions, positioned at the intersection where hot meets cold creating interesting condensation effects on packaging. Natural bathroom lighting, thermometer showing 98°F/37°C partially visible, focus on sensory contrast, authentic non-staged moment.",
+      "ad_reference": null,
+      "product_reference": "https://m.media-amazon.com/images/I/61QHr+jvh7L._UF1000,1000_QL80_.jpg",
+      "aspect_ratio": "16:9"
+    }
+  ]
+}

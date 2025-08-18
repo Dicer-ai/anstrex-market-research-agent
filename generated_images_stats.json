@@ -1,0 +1,52 @@
+{
+  "total_images": 20,
+  "generation_tools": {
+    "Unknown": 16,
+    "Flux": 2,
+    "DALL-E": 2
+  },
+  "themes": {
+    "handwritten": 1,
+    "vibriance_style": 2,
+    "texture": 2,
+    "pattern_interrupt": 2,
+    "water_splash": 1
+  },
+  "file_extensions": {
+    ".jpg": 20
+  },
+  "file_sizes": {
+    "total_bytes": 11301019,
+    "average_bytes": 565050.95,
+    "min_bytes": 326940,
+    "max_bytes": 815598
+  },
+  "files_by_tool": {
+    "Unknown": [
+      "3923837c-e3d0-4309-a51c-46f3f4b8190f.jpg",
+      "87_tmpdi77pdw9.jpg",
+      "84_tmp90pilicb.jpg",
+      "88_tmpng07raod.jpg",
+      "78_tmp1wv2yvwz.jpg",
+      "72_tmppx3elmc8.jpg",
+      "fd511f1e-4137-4600-a520-7fa73aa26b80.jpg",
+      "70_tmp22ji68gi.jpg",
+      "676f0a0f-651d-42e8-8b9b-1ec471a2b7fc.jpg",
+      "95_tmp2gja1pps.jpg",
+      "38_tmpfsr5r8rh.jpg",
+      "68_tmpsjk4i5z_.jpg",
+      "60_tmp_43zy2a4.jpg",
+      "75_tmpn4nhoqmh.jpg",
+      "82_tmpxw5pumn2.jpg",
+      "25_tmphii_6do4.jpg"
+    ],
+    "Flux": [
+      "vib_004_handwritten_note_flux-1.1-pro_20250810_162953.jpg",
+      "pattern_interrupt_texture_14_flux-1.1-pro_20250811_135532.jpg"
+    ],
+    "DALL-E": [
+      "pattern_interrupt_texture_14_gpt-image-1_20250811_135641.jpg",
+      "vib_014_water_splash_gpt-image-1_20250810_165801.jpg"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "batch_name": "vibriance_no_product_20250812",
+  "models": ["gpt-image-1"],
+  "prompts": [
+    {
+      "id": "vib_mirror_shock_01",
+      "generation_type": "new",
+      "prompt_text": "Amateur phone photo taken by husband, woman in her late 50s frozen mid-gasp looking at bathroom mirror, her hand touching her neck in genuine surprise, natural morning light from small window creating harsh shadows that emphasize skin texture, slightly blurry from movement, beige (#E7CBA8) bathrobe, messy bathroom counter with everyday items, shot from doorway angle, authentic candid moment, no makeup, real skin with visible pores but something has clearly changed, 1/3 face visible in mirror reflection.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_photo_compare_02",
+      "generation_type": "new",
+      "prompt_text": "Grainy smartphone photo of two physical photographs laid on worn wooden table, left photo from 1995 wedding showing bride with smooth skin, right photo from 2024 family reunion showing same woman looking younger than expected, natural window light creating glare on photos, finger pointing at recent photo, coffee ring stains on table, slight motion blur, authentic family photo album moment, focus on neck and jawline area in both photos, golden ratio positioning of key details at 61.8% frame height.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_pillow_mystery_03",
+      "generation_type": "new",
+      "prompt_text": "Extreme close-up macro shot of beige (#E7CBA8) silk pillowcase with deep sleep lines imprinted, harsh morning sunlight from blinds creating striped shadows, one side shows deep creases from face imprint, other side mysteriously smooth, amateur photography with slight overexposure, dust particles visible in light beam, wrinkled sheets in background out of focus, creates visual puzzle about why one side has no lines, authentic bedroom morning light.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_daughter_test_04",
+      "generation_type": "new",
+      "prompt_text": "Candid moment captured on phone, teenage daughter's hand gently pulling her 55-year-old mother's cheek skin to examine it closely, both in profile, natural kitchen lighting, daughter's expression of genuine confusion and curiosity, mother trying not to smile, breakfast table setting blurred in background, authentic family moment, no posing, slight grain from indoor lighting, focus on the skin elasticity being tested, morning coffee cups visible.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_spot_tracking_05",
+      "generation_type": "new",
+      "prompt_text": "Top-down amateur photo of woman's hands flat on white paper, someone drawing circles around fading age spots with pencil, harsh desk lamp creating strong shadows, multiple eraser marks showing previous larger circles now redrawn smaller, coffee mug corner visible, authentic documentation moment, slight camera shake, beige (#E7CBA8) sleeve visible, creates mystery about shrinking spots, date notations next to circles showing progression.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_zoom_surprise_06",
+      "generation_type": "new",
+      "prompt_text": "Screen capture quality photo of laptop showing video call, exactly 5 shocked faces in gallery view all staring at one participant, natural room lighting on subjects, genuine surprise expressions, coffee cups and home backgrounds visible, focus on the one person everyone is looking at who appears younger than expected, authentic work-from-home setup, slight pixelation from screen capture, creates curiosity about what changed, meeting timer showing 23:47.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_neck_shadow_07",
+      "generation_type": "new",
+      "prompt_text": "Artistic but amateur photo of woman's neck and jawline in profile against white wall, golden hour sunlight from window creating dramatic shadows that should show sagging but mysteriously don't, dust particles in light beam, beige (#E7CBA8) curtain edge visible, slight overexposure, her hand pulling hair back at golden ratio position (61.8% frame height), wedding ring catching light, natural unposed moment, visible skin texture but unexpectedly tight contours.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_makeup_reveal_08",
+      "generation_type": "new",
+      "prompt_text": "Bathroom counter chaos photo, used makeup wipe with beige foundation on it next to woman's bare face reflection in mirror showing surprisingly smooth skin underneath, harsh bathroom lighting, toothbrush and everyday items scattered, water droplets on mirror, amateur night photo with flash creating hotspots, creates confusion about why skin looks better without makeup, golden ratio positioning of key elements, authentic bathroom mess.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_id_paradox_09",
+      "generation_type": "new",
+      "prompt_text": "Shaky handheld photo of woman holding her 10-year-old driver's license next to her face, natural car interior lighting through windshield, genuine bewilderment on her face as she looks younger now than in old photo, steering wheel partially visible, beige (#E7CBA8) car interior, authentic candid moment, slight motion blur from one-handed photo, focus on the impossible comparison, expiration date clearly visible showing 2015.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "vib_morning_neck_10",
+      "generation_type": "new",
+      "prompt_text": "Accidental photo taken during morning stretch, woman's neck extended back, harsh morning light from window revealing impossibly smooth neck skin for someone in their 50s, messy bedroom, unmade bed with beige (#E7CBA8) sheets, authentic wake-up moment, slight blur from movement, her expression of surprise at her own reflection in closet mirror, creates mystery about the transformation, no posing just genuine reaction, alarm clock showing 6:23 AM.",
+      "ad_reference": null,
+      "product_reference": null,
+      "aspect_ratio": "16:9"
+    }
+  ]
+}

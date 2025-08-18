@@ -78,7 +78,6 @@ images/
 *.mp3
 
 # Data files that might contain sensitive information
-*.json
 !requirements.json
 !package.json
 !tsconfig.json
